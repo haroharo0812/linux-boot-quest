@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- この PC の WSL で取った実測の控え (WSL が無い PC でも同じ画面を見せるため) -->
+  <ItemGroup>
+    <EmbeddedResource Include="Data\lab-snapshot.json" LogicalName="lab-snapshot.json" />
+  </ItemGroup>
+
+</Project>

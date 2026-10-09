@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LinuxBootQuest.App/LinuxBootQuest.App.csproj" />
+    <Project Path="src/LinuxBootQuest.Core/LinuxBootQuest.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LinuxBootQuest.Tests/LinuxBootQuest.Tests.csproj" />
+  </Folder>
+</Solution>

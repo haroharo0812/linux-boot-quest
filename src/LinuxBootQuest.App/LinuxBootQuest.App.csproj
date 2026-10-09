@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\LinuxBootQuest.Core\LinuxBootQuest.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>LinuxBootQuest</AssemblyName>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyTitle>ブートクエスト Linux 編</AssemblyTitle>
+    <Product>ブートクエスト Linux 編 ～電源ボタンからアプリまで～</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>
